@@ -1,1 +1,8 @@
-Devops learning started
+# DevOps Learning
+
+- DevOps learning started.
+- Learning Kubernetes as part of DevOps training.
+
+## Objective
+
+Practice Git branching and merge conflict resolution.
