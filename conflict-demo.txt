@@ -6,3 +6,4 @@
 ## Objective
 
 Practice Git branching and merge conflict resolution.
+Learning Git stash in devops
