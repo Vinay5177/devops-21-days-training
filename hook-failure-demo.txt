@@ -1,0 +1,1 @@
+valid line\invalid line with trailing spaces
